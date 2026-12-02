@@ -1,0 +1,36 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": [
+    "src/**/*.ts"
+  ],
+  "references": [
+    {
+      "path": "../core-model"
+    },
+    {
+      "path": "../rules-data"
+    },
+    {
+      "path": "../rules-engine"
+    },
+    {
+      "path": "../field-catalog"
+    },
+    {
+      "path": "../persistence"
+    },
+    {
+      "path": "../ingest"
+    },
+    {
+      "path": "../questionnaire"
+    },
+    {
+      "path": "../doc-requirements"
+    }
+  ]
+}

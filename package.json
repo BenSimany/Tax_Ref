@@ -1,0 +1,35 @@
+{
+  "name": "tax-ref",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "\u05db\u05dc\u05d9 \u05de\u05e7\u05d5\u05de\u05d9 \u05dc\u05d4\u05db\u05e0\u05ea \u05d4\u05d7\u05d6\u05e8 \u05de\u05e1 \u05de\u05d5\u05dc \u05e8\u05e9\u05d5\u05ea \u05d4\u05de\u05e1\u05d9\u05dd. \u05e8\u05d0\u05d4 \u05d0\u05e4\u05d9\u05d5\u05e0\u05d9\u05dd/Tax_Ref_Master_Spec.md",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "start": "npm start --workspace apps/desktop",
+    "typecheck": "tsc --build --force",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "boundaries": "node scripts/check-boundaries.mjs",
+    "data": "python -X utf8 -I scripts/gen_year_rules.py && python -X utf8 -I scripts/gen_fields_135.py && python -X utf8 -I scripts/gen_fields_prior_years.py && python -X utf8 -I scripts/gen_targets_135.py && python -X utf8 -I scripts/gen_settlements.py --strict && python -X utf8 -I scripts/gen_questionnaire.py",
+    "verify": "npm run boundaries && npm run typecheck && npm run test"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "typescript": "5.7.2",
+    "vitest": "2.1.8"
+  },
+  "dependencies": {
+    "zod": "3.24.1"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true,
+    "electron@37.2.3": true
+  }
+}

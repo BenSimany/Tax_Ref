@@ -1,0 +1,1886 @@
+{
+  "schemaVersion": 1,
+  "version": "v1",
+  "sections": [
+    {
+      "key": "screening",
+      "title": "בדיקת התאמה לטופס 135",
+      "questions": [
+        "screen.businessIncome",
+        "screen.microBusiness",
+        "screen.foreignIncome",
+        "screen.controllingShareholder",
+        "screen.trustIncome",
+        "screen.kibbutzMember",
+        "screen.severanceSpread8c",
+        "screen.taxableLandBetterment",
+        "screen.nonTradedCapitalGain",
+        "screen.mandatoryFiler",
+        "screen.expensesAgainstIncome",
+        "screen.preMarriageOrInheritedProperty"
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "הרכב הדוח והאנשים",
+      "questions": [
+        "report.scope",
+        "person.maritalStatus",
+        "person.sex",
+        "person.birthDate",
+        "person.residency",
+        "partner.sex",
+        "partner.registeredSpouse",
+        "employers.count",
+        "children.any",
+        "children.list"
+      ]
+    },
+    {
+      "key": "branches",
+      "title": "נסיבות והטבות",
+      "questions": [
+        "socialInsurance.any",
+        "socialInsurance.channel",
+        "industrialShifts.any",
+        "donations.any",
+        "donations.carriedForward",
+        "lifeInsurance.any",
+        "pension.any",
+        "pension.multipleEmployers",
+        "pension.received",
+        "pension.months",
+        "pension.gross",
+        "pension.severanceGrant",
+        "pension.commuted",
+        "pension.recognised",
+        "retirement.any",
+        "retirement.grant",
+        "retirement.lastSalary",
+        "retirement.yearsOfWork",
+        "retirement.onDeath",
+        "retirement.spreading",
+        "investmentIncome.any",
+        "capitalMarket.any",
+        "capitalMarket.gain25",
+        "capitalMarket.gainOther",
+        "capitalMarket.currentLoss",
+        "capitalMarket.carriedLoss",
+        "capitalMarket.otherLosses",
+        "otherIncome.any",
+        "gambling.any",
+        "renewableEnergy.any",
+        "providentWithdrawal.any",
+        "studies.any",
+        "studies.kind",
+        "studies.finishYear",
+        "studies.years",
+        "studies.internshipFinishYear",
+        "studies.alreadyUsed",
+        "service.any",
+        "service.discharge",
+        "service.months",
+        "eilat.any",
+        "eilat.months",
+        "settlement.any",
+        "settlement.name",
+        "settlement.months",
+        "immigrant.any",
+        "immigrant.arrival",
+        "disability.any",
+        "disabledChild.any",
+        "disabledChild.institution",
+        "institutionCare.disabledIncome",
+        "institutionCare.disabledHasSpouse",
+        "singleParent.any",
+        "singleParent.sharedHousehold",
+        "alimony.any",
+        "maintenance.children",
+        "residentialRent.any",
+        "bank.details"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "key": "screen.businessIncome",
+      "prompt": "האם הייתה לך או לבן או בת הזוג הכנסה מעסק או ממשלח יד?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.microBusiness",
+      "prompt": "האם אחד מכם היה בעל עסק זעיר?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.foreignIncome",
+      "prompt": "האם הייתה הכנסה מחו״ל, חייבת או פטורה?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.controllingShareholder",
+      "prompt": "האם אחד מכם היה בעל שליטה בחברה?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.trustIncome",
+      "prompt": "האם היו הכנסות מנאמנות?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.kibbutzMember",
+      "prompt": "האם אחד מכם חבר קיבוץ?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.severanceSpread8c",
+      "prompt": "האם ביקשתם פריסת פיצויים לפי סעיף 8(ג)?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.taxableLandBetterment",
+      "prompt": "האם היה שבח חייב ממכירת זכות במקרקעין?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.nonTradedCapitalGain",
+      "prompt": "האם היה רווח הון שאינו מניירות ערך סחירים?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.mandatoryFiler",
+      "prompt": "האם אתם חייבים בהגשת דוח שנתי?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.expensesAgainstIncome",
+      "prompt": "האם אתם דורשים הוצאות כנגד הכנסה?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "screen.preMarriageOrInheritedProperty",
+      "prompt": "האם הייתה הכנסה מרכוש שהיה לאחד מכם שנה לפני הנישואין, או שהתקבל בירושה?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "report.scope",
+      "prompt": "על מי הדוח?",
+      "kind": "single",
+      "options": [
+        {
+          "value": "selfOnly",
+          "label": "הכנסותיי בלבד"
+        },
+        {
+          "value": "joint",
+          "label": "הכנסותיי והכנסות בן או בת זוגי"
+        }
+      ]
+    },
+    {
+      "key": "person.maritalStatus",
+      "prompt": "מה היה המצב המשפחתי בשנת המס?",
+      "kind": "single",
+      "options": [
+        {
+          "value": "single",
+          "label": "רווק או רווקה"
+        },
+        {
+          "value": "married",
+          "label": "נשוי או נשואה"
+        },
+        {
+          "value": "widowed",
+          "label": "אלמן או אלמנה"
+        },
+        {
+          "value": "divorced",
+          "label": "גרוש או גרושה"
+        },
+        {
+          "value": "separated",
+          "label": "פרוד או פרודה"
+        }
+      ]
+    },
+    {
+      "key": "person.sex",
+      "prompt": "מה המין לצורך נקודת הזיכוי?",
+      "kind": "single",
+      "options": [
+        {
+          "value": "male",
+          "label": "זכר"
+        },
+        {
+          "value": "female",
+          "label": "נקבה"
+        }
+      ],
+      "note": "לאישה נקודת זיכוי נוספת של חצי נקודה, ולכן השדה נדרש לחישוב."
+    },
+    {
+      "key": "person.birthDate",
+      "prompt": "מה שנת וחודש הלידה?",
+      "kind": "yearMonth"
+    },
+    {
+      "key": "person.residency",
+      "prompt": "האם היית תושב ישראל לצורכי מס בשנת המס?",
+      "kind": "single",
+      "options": [
+        {
+          "value": "resident",
+          "label": "כן"
+        },
+        {
+          "value": "nonResident",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא בטוח"
+        }
+      ]
+    },
+    {
+      "key": "partner.sex",
+      "prompt": "מה המין של בן או בת הזוג?",
+      "kind": "single",
+      "options": [
+        {
+          "value": "male",
+          "label": "זכר"
+        },
+        {
+          "value": "female",
+          "label": "נקבה"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "report.scope"
+          },
+          {
+            "const": "joint"
+          }
+        ]
+      }
+    },
+    {
+      "key": "partner.registeredSpouse",
+      "prompt": "מי מכם רשום כבן הזוג הרשום?",
+      "kind": "single",
+      "options": [
+        {
+          "value": "me",
+          "label": "אני"
+        },
+        {
+          "value": "partner",
+          "label": "בן או בת הזוג"
+        },
+        {
+          "value": "unknown",
+          "label": "לא בטוח"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "report.scope"
+          },
+          {
+            "const": "joint"
+          }
+        ]
+      },
+      "note": "הקוד שמופיע בטופס 106 אינו קובע מי בן הזוג הרשום. הבחירה תקפה לחמש שנים לפחות."
+    },
+    {
+      "key": "employers.count",
+      "prompt": "כמה מעסיקים או משלמים היו בשנת המס?",
+      "kind": "number",
+      "requiresDocuments": [
+        "form106"
+      ],
+      "opensFields": [
+        "salary",
+        "withheldSalaryTax"
+      ]
+    },
+    {
+      "key": "children.any",
+      "prompt": "האם יש ילדים שטרם מלאו להם 19 בשנת המס?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ]
+    },
+    {
+      "key": "children.list",
+      "prompt": "פרטי הילדים: שנת לידה, חזקה, ומוגבלות אם קיימת",
+      "kind": "childList",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "children.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "קבוצות הגיל בטופס הן נולד, 1-2, 3, 4-5, 6-17 ו-18. הגיל נקבע לפי השנה שבה מלאו לילד השנים בשנת המס."
+    },
+    {
+      "key": "socialInsurance.any",
+      "prompt": "האם קיבלת תשלומים מהמוסד לביטוח לאומי? למשל דמי אבטלה, דמי לידה, שמירת היריון או מילואים",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "socialInsurance"
+      ]
+    },
+    {
+      "key": "socialInsurance.channel",
+      "prompt": "כיצד התקבל התשלום?",
+      "kind": "single",
+      "options": [
+        {
+          "value": "throughEmployer",
+          "label": "דרך המעסיק, והוא מופיע בטופס 106"
+        },
+        {
+          "value": "asEmployeeNotIn106",
+          "label": "דרך המעסיק, אך אינו מופיע בטופס 106"
+        },
+        {
+          "value": "direct",
+          "label": "ישירות אליי, לא כשכיר"
+        },
+        {
+          "value": "unknown",
+          "label": "לא בטוח"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "socialInsurance.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "opensFields": [
+        "socialInsuranceAsEmployeeNotIn106",
+        "socialInsuranceDirect"
+      ],
+      "note": "ההבחנה קובעת את היעד: תקבול שכבר כלול ב-106 נספר פעם אחת בשדה השכר, תקבול כשכיר שאינו ב-106 נרשם בשדות 194 ו-196, ותקבול ישיר בשדות 250 ו-270."
+    },
+    {
+      "key": "industrialShifts.any",
+      "prompt": "האם הייתה עבודה במשמרות בתעשייה?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "form106"
+      ],
+      "opensFields": [
+        "industrialShifts"
+      ]
+    },
+    {
+      "key": "donations.any",
+      "prompt": "האם תרמת למוסדות ציבור שאושרו לפי סעיף 46?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "donationReceipt"
+      ],
+      "opensFields": [
+        "donations"
+      ]
+    },
+    {
+      "key": "donations.carriedForward",
+      "prompt": "האם אתה מבקש לנצל עודף תרומות משנים קודמות?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "donations.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301"
+    },
+    {
+      "key": "lifeInsurance.any",
+      "prompt": "האם שילמת פרמיות לביטוח חיים או לביטוח קצבת שאירים?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "lifeInsuranceCert",
+        "form106"
+      ],
+      "opensFields": [
+        "lifeInsuranceRisk",
+        "survivorsPension"
+      ]
+    },
+    {
+      "key": "pension.any",
+      "prompt": "האם היו הפקדות לקופת גמל לקצבה או לקרן השתלמות?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "pensionContributionCert",
+        "form106"
+      ],
+      "opensFields": [
+        "insuredIncome",
+        "employerPension",
+        "employeePensionCredit"
+      ]
+    },
+    {
+      "key": "pension.multipleEmployers",
+      "prompt": "האם היו הפקדות מכמה מעסיקים, שההכנסה בגינן עולה על התקרה?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "pension.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "requiresDocuments": [
+        "form134"
+      ],
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "134",
+      "note": "הפרשות עודפות מכמה מעסיקים מחייבות נספח לחישוב בטופס 134."
+    },
+    {
+      "key": "pension.received",
+      "prompt": "האם קיבלת קצבה (פנסיה) בשנת המס?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "form106"
+      ],
+      "opensFields": [
+        "taxableRetirement"
+      ]
+    },
+    {
+      "key": "pension.months",
+      "prompt": "בעד כמה חודשים בשנת המס התקבלה הקצבה?",
+      "kind": "number",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "pension.received"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "תקרת הקצבה המזכה נספרת לפי החודשים שבעדם התקבלה הקצבה."
+    },
+    {
+      "key": "pension.gross",
+      "prompt": "מה סך הקצבה שהתקבלה בשנת המס, לפני הפטור?",
+      "kind": "money",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "pension.received"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "pension.severanceGrant",
+      "prompt": "האם משכת מענקי פרישה פטורים ממס ב-32 השנים שלפני גיל הפרישה?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "pension.received"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "blocksRoute": [
+        "estimate"
+      ],
+      "note": "משיכה כזו מקטינה את הפטור על הקצבה לפי נוסחת הקיזוז או נוסחת השילוב."
+    },
+    {
+      "key": "pension.commuted",
+      "prompt": "האם הוונת חלק מהקצבה?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "pension.received"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "blocksRoute": [
+        "estimate"
+      ]
+    },
+    {
+      "key": "pension.recognised",
+      "prompt": "האם יש לך קצבה מוכרת?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "pension.received"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "blocksRoute": [
+        "estimate"
+      ],
+      "note": "קצבה מוכרת היא החלק שמקורו בתשלומים שלא זכו לניכוי או לזיכוי, ויש עליו פטור נוסף."
+    },
+    {
+      "key": "retirement.any",
+      "prompt": "האם התקבל מענק פרישה או מענק עקב מוות בשנת המס?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "form161",
+        "form106"
+      ],
+      "opensFields": [
+        "taxableRetirement"
+      ],
+      "note": "על מענק פרישה הפטור הוא 150% מהמשכורת האחרונה לכל שנת עבודה, עד תקרה שנתית. נדרש טופס 161."
+    },
+    {
+      "key": "retirement.grant",
+      "prompt": "מה סכום המענק שהתקבל בשנת המס?",
+      "kind": "money",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "retirement.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "retirement.lastSalary",
+      "prompt": "מה המשכורת החודשית האחרונה?",
+      "kind": "money",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "retirement.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "הפטור נגזר ממנה, ולא מהמענק עצמו."
+    },
+    {
+      "key": "retirement.yearsOfWork",
+      "prompt": "כמה שנות עבודה שולם בעדן המענק?",
+      "kind": "number",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "retirement.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "שנה חלקית נספרת לפי חלקה."
+    },
+    {
+      "key": "retirement.onDeath",
+      "prompt": "האם המענק התקבל עקב מוות?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "retirement.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "blocksRoute": [
+        "form135",
+        "estimate"
+      ],
+      "alternative": "1301",
+      "note": "מענק עקב מוות פטור עד שתי משכורות לכל שנת עבודה, ועל העודף חל סעיף 125א שמגביל את שיעור המס ל-40%. לטופס 135 אין שדה למענק כזה, והדיווח הוא בטופס 1301."
+    },
+    {
+      "key": "retirement.spreading",
+      "prompt": "האם ביקשת פריסת הפיצויים לפי סעיף 8(ג)?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "showIf": {
+        "all": [
+          {
+            "eq": [
+              {
+                "answer": "retirement.any"
+              },
+              {
+                "const": "yes"
+              }
+            ]
+          },
+          {
+            "eq": [
+              {
+                "answer": "retirement.onDeath"
+              },
+              {
+                "const": "no"
+              }
+            ]
+          }
+        ]
+      },
+      "blocksRoute": [
+        "form135"
+      ],
+      "alternative": "1301",
+      "note": "מי שביקש פריסה אינו רשאי להשתמש בטופס 135."
+    },
+    {
+      "key": "investmentIncome.any",
+      "prompt": "האם היו ריבית, דיבידנד או רווחים מניירות ערך או מפקדונות?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "form867"
+      ],
+      "opensFields": [
+        "interestSecurities15",
+        "interestSecurities20",
+        "interestSecurities25",
+        "interestSecurities35",
+        "dividendRedeemableShares25",
+        "depositInterest15",
+        "depositInterest20",
+        "depositInterest25",
+        "withheldInterestTax"
+      ],
+      "note": "כל שורה נרשמת לפי שיעור המס שנוכה עליה, כפי שמופיע בטופס 867."
+    },
+    {
+      "key": "capitalMarket.any",
+      "prompt": "האם מכרת ניירות ערך סחירים בשנת המס?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "form867",
+        "form1322"
+      ],
+      "opensFields": [
+        "capitalSalesTurnover",
+        "capitalFormCount",
+        "capitalLossCarryForward"
+      ],
+      "note": "הנתונים נלקחים מטופס 867א+ב ומנספח ג, טופס 1322."
+    },
+    {
+      "key": "capitalMarket.gain25",
+      "prompt": "רווח הון ריאלי מניירות ערך, לפני קיזוזים",
+      "kind": "money",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "capitalMarket.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "השורה הנפוצה. שיעור המס עליה 25%."
+    },
+    {
+      "key": "capitalMarket.gainOther",
+      "prompt": "האם היו רווחים בשיעור אחר: 15% על אג\"ח לא צמודה, 30% לבעל מניות מהותי, או 35% על ני\"ע זרים?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "capitalMarket.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "blocksRoute": [
+        "estimate"
+      ],
+      "note": "טופס 1322 מדפיס חמש עמודות שיעור. האומדן מכסה את עמודת ה-25% בלבד, ושאר העמודות דורשות את פירוט העסקאות."
+    },
+    {
+      "key": "capitalMarket.currentLoss",
+      "prompt": "הפסד הון מניירות ערך שנמכרו בשנת המס",
+      "kind": "money",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "capitalMarket.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "capitalMarket.carriedLoss",
+      "prompt": "הפסד הון מניירות ערך שהועבר משנים קודמות",
+      "kind": "money",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "capitalMarket.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "הפסד שנוצר משנת 2006 ואילך מקוזז כנגד רווח הון בלבד, ולא כנגד ריבית ודיבידנד."
+    },
+    {
+      "key": "capitalMarket.otherLosses",
+      "prompt": "האם יש הפסד הון שאינו מניירות ערך, או הפסד עסקי?",
+      "kind": "yesNoUnknown",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        },
+        {
+          "value": "unknown",
+          "label": "לא ידוע"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "capitalMarket.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "blocksRoute": [
+        "estimate"
+      ],
+      "note": "כל אחד מהם מוציא את התיק מטופס 135."
+    },
+    {
+      "key": "otherIncome.any",
+      "prompt": "האם היו הכנסות אחרות שאינן מיגיעה אישית, כגון השכרת ציוד?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "opensFields": [
+        "otherRegularRateIncome",
+        "housePropertyIncome"
+      ],
+      "note": "נרשמות בשיעורי מס רגילים, על סולם נפרד שמונח מעל ההכנסה מיגיעה אישית."
+    },
+    {
+      "key": "gambling.any",
+      "prompt": "האם היו זכיות מהימורים, הגרלות או פרסים?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "opensFields": [
+        "gambling35"
+      ]
+    },
+    {
+      "key": "renewableEnergy.any",
+      "prompt": "האם הייתה הכנסה מהשכרת מקרקעין לפי חוק אנרגיות מתחדשות?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "opensFields": [
+        "renewableEnergyRent31"
+      ]
+    },
+    {
+      "key": "providentWithdrawal.any",
+      "prompt": "האם היו משיכות שלא כדין מקופת גמל?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "opensFields": [
+        "illegalProvidentWithdrawal"
+      ]
+    },
+    {
+      "key": "studies.any",
+      "prompt": "האם סיימת לימודים לתואר אקדמי או לימודי מקצוע?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "form119"
+      ]
+    },
+    {
+      "key": "studies.kind",
+      "prompt": "מה סוג הלימודים שסיימת?",
+      "kind": "single",
+      "options": [
+        {
+          "value": "bachelor",
+          "label": "תואר ראשון"
+        },
+        {
+          "value": "master",
+          "label": "תואר שני"
+        },
+        {
+          "value": "vocationalCertificate",
+          "label": "לימודי מקצוע"
+        },
+        {
+          "value": "doctorMedicine",
+          "label": "תואר שלישי ברפואה או ברפואת שיניים"
+        },
+        {
+          "value": "directTrackDoctorate",
+          "label": "מסלול ישיר לתואר שלישי"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "studies.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "studies.finishYear",
+      "prompt": "באיזו שנה סיימת את הלימודים?",
+      "kind": "year",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "studies.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "studies.years",
+      "prompt": "כמה שנות לימוד אקדמיות למדת לתואר הזה?",
+      "kind": "number",
+      "showIf": {
+        "all": [
+          {
+            "eq": [
+              {
+                "answer": "studies.any"
+              },
+              {
+                "const": "yes"
+              }
+            ]
+          },
+          {
+            "not": {
+              "in": [
+                {
+                  "answer": "studies.kind"
+                },
+                {
+                  "const": [
+                    "doctorMedicine",
+                    "directTrackDoctorate"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "note": "מ-2023 הוראת השעה אינה בתוקף, וחלים סעיפי הפקודה המקוריים שבהם מספר שנות הזכאות שווה למספר שנות הלימוד. לכן השאלה נדרשת למי שסיים מ-2023 ואילך."
+    },
+    {
+      "key": "studies.internshipFinishYear",
+      "prompt": "אם נדרשה התמחות, באיזו שנה סיימת אותה?",
+      "kind": "yearOrNone",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "studies.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "studies.alreadyUsed",
+      "prompt": "האם נקודת הזיכוי בגין התואר נוצלה בשנה קודמת?",
+      "kind": "single",
+      "options": [
+        {
+          "value": "no",
+          "label": "לא נוצלה"
+        },
+        {
+          "value": "yes",
+          "label": "כבר נוצלה"
+        },
+        {
+          "value": "unknown",
+          "label": "לא בטוח"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "studies.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "service.any",
+      "prompt": "האם אתה חייל משוחרר, לרבות שירות לאומי?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "serviceDischargeProof"
+      ]
+    },
+    {
+      "key": "service.discharge",
+      "prompt": "מה חודש ושנת השחרור משירות סדיר?",
+      "kind": "yearMonth",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "service.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "חלון הזכאות הוא 36 חודשים שתחילתם בחודש שלאחר חודש השחרור. שדות 224 או 324."
+    },
+    {
+      "key": "service.months",
+      "prompt": "כמה חודשי שירות סדיר מלאים?",
+      "kind": "number",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "service.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "גבר ששירת 23 חודשים מלאים ואישה ששירתה 22 זכאים לשישית נקודה לכל חודש מזכה. שירות קצר יותר מזכה בשתים-עשרה-ית. שדות 024 או 124."
+    },
+    {
+      "key": "eilat.any",
+      "prompt": "האם הייתה לך הכנסה מיגיעה אישית שהופקה באילת?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "opensFields": [
+        "eilatIncome"
+      ],
+      "note": "ההנחה לתושב אילת היא זיכוי של 10% מההכנסה שהופקה באילת, עד תקרה שנתית."
+    },
+    {
+      "key": "eilat.months",
+      "prompt": "כמה חודשים בשנת המס היית תושב אילת?",
+      "kind": "number",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "eilat.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "settlement.any",
+      "prompt": "האם גרת ביישוב מזכה?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "form1312A"
+      ]
+    },
+    {
+      "key": "settlement.name",
+      "prompt": "באיזה יישוב מזכה גרת?",
+      "kind": "localitySearch",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "settlement.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "שיעור ההנחה, תקרת ההכנסה וקוד התקרה לשדות 093 או 193 נלקחים מרשימת היישובים של אותה שנת מס."
+    },
+    {
+      "key": "settlement.months",
+      "prompt": "כמה חודשים בשנת המס גרת ביישוב?",
+      "kind": "number",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "settlement.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "החודשים מקטינים את ההכנסה שעליה ניתנת ההנחה, ולא את התקרה."
+    },
+    {
+      "key": "immigrant.any",
+      "prompt": "האם אתה עולה חדש או תושב חוזר מוטב?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "immigrationCert",
+        "returningResidentCert"
+      ]
+    },
+    {
+      "key": "immigrant.arrival",
+      "prompt": "מה תאריך העלייה או החזרה לארץ?",
+      "kind": "yearMonth",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "immigrant.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      }
+    },
+    {
+      "key": "disability.any",
+      "prompt": "האם אחד מכם עיוור או נכה 100% לפי סעיף 9(5)?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "disabilityApproval",
+        "blindCert"
+      ],
+      "opensFields": [
+        "exemptDisability95"
+      ],
+      "blocksRoute": [
+        "estimate"
+      ]
+    },
+    {
+      "key": "disabledChild.any",
+      "prompt": "האם יש ילד עם מוגבלות שבגינו נדרשות נקודות זיכוי?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "requiresDocuments": [
+        "form116A"
+      ]
+    },
+    {
+      "key": "disabledChild.institution",
+      "prompt": "האם שילמת עבור החזקת הילד במוסד, ואתה מעדיף זיכוי על ההוצאה?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "disabledChild.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "requiresDocuments": [
+        "form116A",
+        "form127"
+      ],
+      "opensFields": [
+        "institutionCare"
+      ],
+      "note": "לא ניתן לקבל גם שתי נקודות זיכוי וגם זיכוי החזקה במוסד לאותו ילד. יש לבחור."
+    },
+    {
+      "key": "institutionCare.disabledIncome",
+      "prompt": "מה סך ההכנסות של בעל המוגבלות ובן או בת זוגו, חייבות ופטורות?",
+      "kind": "money",
+      "showIf": {
+        "eq": [
+          {
+            "answer": "disabledChild.institution"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "הזיכוי מותנה בכך שהן אינן עולות על תקרת השנה."
+    },
+    {
+      "key": "institutionCare.disabledHasSpouse",
+      "prompt": "האם לבעל המוגבלות יש בן או בת זוג?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "disabledChild.institution"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "התקרה לבני זוג גבוהה מזו של יחיד."
+    },
+    {
+      "key": "singleParent.any",
+      "prompt": "האם אתה הורה במשפחה חד הורית שמקבל קצבת ילדים?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "showIf": {
+        "ne": [
+          {
+            "answer": "person.maritalStatus"
+          },
+          {
+            "const": "married"
+          }
+        ]
+      }
+    },
+    {
+      "key": "singleParent.sharedHousehold",
+      "prompt": "האם אתה מנהל משק בית משותף עם יחיד אחר?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "showIf": {
+        "eq": [
+          {
+            "answer": "singleParent.any"
+          },
+          {
+            "const": "yes"
+          }
+        ]
+      },
+      "note": "נקודת הזיכוי מותנית באי ניהול משק בית משותף."
+    },
+    {
+      "key": "alimony.any",
+      "prompt": "האם אתה משלם מזונות לבן זוג לשעבר ונשוי בשנית?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "showIf": {
+        "in": [
+          {
+            "answer": "person.maritalStatus"
+          },
+          {
+            "const": [
+              "divorced",
+              "married",
+              "separated"
+            ]
+          }
+        ]
+      },
+      "requiresDocuments": [
+        "courtDivorceRuling"
+      ]
+    },
+    {
+      "key": "maintenance.children",
+      "prompt": "כמה ילדים שאינם בחזקתך אתה נושא בכלכלתם, ואינך מקבל בגינם קצבת ילדים?",
+      "kind": "number",
+      "showIf": {
+        "ne": [
+          {
+            "answer": "person.maritalStatus"
+          },
+          {
+            "const": "single"
+          }
+        ]
+      }
+    },
+    {
+      "key": "residentialRent.any",
+      "prompt": "האם הייתה הכנסה משכר דירה למגורים?",
+      "kind": "yesNo",
+      "options": [
+        {
+          "value": "yes",
+          "label": "כן"
+        },
+        {
+          "value": "no",
+          "label": "לא"
+        }
+      ],
+      "opensFields": [
+        "residentialRent10",
+        "exemptResidentialRent"
+      ],
+      "note": "הכנסה משכר דירה אינה פוסלת טופס 135. שדה 222 הוא מסלול 10% ושדה 332 הוא הפטור."
+    },
+    {
+      "key": "bank.details",
+      "prompt": "פרטי חשבון הבנק להחזר",
+      "kind": "bankAccount",
+      "requiresDocuments": [
+        "bankProof"
+      ],
+      "opensFields": [
+        "bankAccountNumber",
+        "bankBranchCode"
+      ],
+      "stage": "submission",
+      "note": "פרטי הבנק נאספים בהכנת ההגשה, אחרי החישוב."
+    }
+  ],
+  "notes": [
+    "תשובה חיובית או לא ידועה בסעיף הסינון עוצרת סימון כמוכן לטופס 135, ומציגה את הטופס החלופי.",
+    "שינוי תשובה מחזיר את הענפים הרלוונטיים לבדיקה ומוציא ערכים שהתייתרו מהסיכום הפעיל.",
+    "blocksRoute עם הערך estimate חוסם את האומדן בלבד; הטיוטה נשארת זמינה."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "packages/core-model"
+    },
+    {
+      "path": "packages/rules-data"
+    },
+    {
+      "path": "packages/rules-engine"
+    },
+    {
+      "path": "packages/field-catalog"
+    },
+    {
+      "path": "packages/persistence"
+    },
+    {
+      "path": "packages/ingest"
+    },
+    {
+      "path": "packages/questionnaire"
+    },
+    {
+      "path": "packages/doc-requirements"
+    },
+    {
+      "path": "packages/usecases"
+    }
+  ]
+}

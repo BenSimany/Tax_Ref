@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 2,
+  "taxYear": 2023,
+  "unit": "agorot",
+  "rateUnit": "bps",
+  "status": "verified",
+  "verifiedOn": "2026-11-13",
+  "creditPoint": {
+    "annual": 282000,
+    "lawRef": "סעיף 33א"
+  },
+  "brackets": {
+    "personalExertion": [
+      {
+        "through": 8148000,
+        "bps": 1000
+      },
+      {
+        "through": 11676000,
+        "bps": 1400
+      },
+      {
+        "through": 18744000,
+        "bps": 2000
+      },
+      {
+        "through": 26052000,
+        "bps": 3100
+      },
+      {
+        "through": 54216000,
+        "bps": 3500
+      },
+      {
+        "through": null,
+        "bps": 4700
+      }
+    ],
+    "nonPersonalExertion": [
+      {
+        "through": 26052000,
+        "bps": 3100
+      },
+      {
+        "through": 54216000,
+        "bps": 3500
+      },
+      {
+        "through": null,
+        "bps": 4700
+      }
+    ],
+    "nonPersonalExertionNote": "נגזר ממדרגות יגיעה אישית לפי המדרגות המודפסות בלוח העזר. הכנסה שאינה מיגיעה אישית מתחילה במדרגת 31%."
+  },
+  "surtax": {
+    "threshold": 69828000,
+    "bps": 300,
+    "lawRef": "סעיף 121ב",
+    "capitalSourcesExtraBps": 0,
+    "capitalSourcesNote": null
+  },
+  "creditPoints": {
+    "resident": {
+      "male": 2.25,
+      "female": 2.75,
+      "breakdown": "2 נקודות תושב, רבע נקודה בעד נסיעה לעבודה, וחצי נקודה נוספת לאישה",
+      "lawRef": "סעיפים 34, 36, 36א"
+    },
+    "children": {
+      "column1": {
+        "born": 1.5,
+        "1-5": 2.5,
+        "6-12": 2.0,
+        "13-17": 1.0,
+        "18": 0.5
+      },
+      "column2": {
+        "born": 1.5,
+        "1-5": 2.5,
+        "6-12": 1.0,
+        "13-17": 0.0,
+        "18": 0.0
+      }
+    },
+    "childrenNotes": [
+      "אצל זוג נשוי נקודות הזיכוי בעד ילדים ניתנות רק בחישוב נפרד.",
+      "הזיכוי בעד ילדים לבני זוג נשואים יינתן רק על המס החל על הכנסתם מיגיעה אישית.",
+      "האם רשאית להעביר נקודת זיכוי אחת מתוך נקודות שנת הלידה לשנה העוקבת, בטופס 116ד, שדות 361/362."
+    ],
+    "singleParent": {
+      "points": 1.0,
+      "condition": "הורה במשפחה חד הורית לילד שטרם מלאו לו 19 שהוא מקבל בגינו קצבת ילדים, ואינו מנהל משק בית משותף עם יחיד אחר",
+      "lawRef": "סעיף 40(ב)(2)",
+      "code": "026"
+    },
+    "childrenMaintenance": {
+      "points": 1.0,
+      "condition": "הורה החי בנפרד הנושא בכלכלת ילדיו שאינם סמוכים על שולחנו ואינו מקבל קצבת ילדים",
+      "lawRef": "סעיף 40(ב)",
+      "code": "029/129"
+    },
+    "alimony": {
+      "points": 1.0,
+      "condition": "גרוש המשלם מזונות לבן זוגו לשעבר והוא נשוי בשנית",
+      "lawRef": "סעיף 40א",
+      "code": "028/153"
+    },
+    "disabledChild": {
+      "points": 2.0,
+      "condition": "ילד משותק, עיוור או עם מוגבלות שכלית התפתחותית, או ליקוי למידה חמור עד גיל 18",
+      "lawRef": "סעיף 45",
+      "code": "023/131",
+      "mutuallyExclusiveWith": "132/232",
+      "incomeCeilingNote": "מותנה בכך שהכנסות נטול היכולת אינן עולות על התקרה ליחיד או לבני זוג"
+    },
+    "newImmigrant": {
+      "arrivedUpTo20211231": [
+        {
+          "pointsPerMonth": 0.25,
+          "months": 18
+        },
+        {
+          "pointsPerMonth": 0.16666666666666666,
+          "months": 12
+        },
+        {
+          "pointsPerMonth": 0.08333333333333333,
+          "months": 12
+        }
+      ],
+      "arrivedFrom20220101": [
+        {
+          "pointsPerMonth": 0.08333333333333333,
+          "months": 12
+        },
+        {
+          "pointsPerMonth": 0.25,
+          "months": 18
+        },
+        {
+          "pointsPerMonth": 0.16666666666666666,
+          "months": 12
+        },
+        {
+          "pointsPerMonth": 0.08333333333333333,
+          "months": 12
+        }
+      ],
+      "scheduleSplitYear": 2022,
+      "arrivedFrom20220101Status": "verified",
+      "arrivedFrom20220101Note": "התקופה כולה 54 חודשים, בארבעה מקטעים, ובסך הכל 8.5 נקודות זיכוי.",
+      "lawRef": "סעיף 35",
+      "codes": "044/088, 273/274",
+      "excludableMonthsNote": "לפי בקשת העולה לא תובא בחשבון תקופת שירות סדיר בצה\"ל או תקופת לימודים במוסד על תיכוני."
+    },
+    "degree": {
+      "finishedBetween20140101And20221231": {
+        "regime": "temporaryOrder",
+        "bachelor": {
+          "points": 1.0,
+          "years": 1
+        },
+        "master": {
+          "points": 0.5,
+          "years": 1
+        },
+        "doctorMedicine": [
+          {
+            "points": 1.0,
+            "years": 1
+          },
+          {
+            "points": 0.5,
+            "years": 1
+          }
+        ],
+        "note": "הזכאות היא בשנת המס שלאחר שנת הסיום או בשנה שלאחריה, לפי בחירת היחיד."
+      },
+      "finishedFrom20230101": {
+        "regime": "originalSections",
+        "bachelor": {
+          "pointsPerYear": 1.0,
+          "yearsEqualToStudyYears": true,
+          "maxYears": 3
+        },
+        "master": {
+          "pointsPerYear": 0.5,
+          "yearsEqualToStudyYears": true,
+          "maxYears": 2
+        },
+        "doctorMedicineOrDentistry": [
+          {
+            "pointsPerYear": 1.0,
+            "years": 3
+          },
+          {
+            "pointsPerYear": 0.5,
+            "years": 2
+          }
+        ],
+        "directTrackDoctorate": {
+          "note": "התואר הראשון לפי כלל התואר הראשון, והתואר השלישי מחצית נקודה לשתי שנות מס"
+        },
+        "vocationalCertificate": {
+          "pointsPerYear": 1.0,
+          "yearsEqualToStudyYears": true,
+          "maxYears": 3
+        }
+      },
+      "regimeBoundaries": {
+        "temporaryOrderFromYear": 2014,
+        "temporaryOrderToYear": 2022,
+        "note": "הוראת השעה חלה על מי שסיים לימודים בשנים 2014 עד 2022 ועד בכלל. מ-2023 חלים סעיפי הפקודה המקוריים."
+      },
+      "internshipDeferral": "בתחום עיסוק שנדרשת בו התמחות אפשר לדחות את המימוש לשנה שלאחר סיום ההתמחות, ובלבד שההתמחות החלה לא יאוחר משנת המס שלאחר סיום הלימודים.",
+      "lawRef": "סעיפים 40ג, 40ד",
+      "codes": "181/182",
+      "form119Codes": {
+        "1": "תואר ראשון",
+        "2": "תואר שני",
+        "12": "זכאות בשני תארים באותה שנת מס"
+      },
+      "startsFrom": "שנת המס שלאחר שנת המס שבה הסתיימו הלימודים"
+    },
+    "dischargedSoldier": {
+      "status": "verified",
+      "note": "סעיף 39א. חלון הזכאות הוא 36 חודשים שתחילתם בחודש שלאחר חודש השחרור. גבר ששירת 23 חודשים מלאים ואישה ששירתה 22 זכאים לשישית נקודה לכל חודש מזכה, ושירות קצר יותר מזכה בשתים-עשרה-ית לחודש. שדות 224/324 לתאריך השחרור ו-024/124 למספר חודשי השירות המלאים.",
+      "codes": "224/324, 024/124",
+      "entitlementMonths": 36,
+      "fullServiceMonths": {
+        "male": 23,
+        "female": 22
+      },
+      "twelfthsPerMonth": {
+        "fullService": 2,
+        "shortService": 1
+      },
+      "minimumServiceMonths": 12
+    },
+    "youth": {
+      "status": "verified",
+      "points": 1.0,
+      "fromAge": 16,
+      "toAge": 17,
+      "note": "נקודת זיכוי לנער. הזכאות נקבעת לפי שנת הלידה בלבד: שנת המס פחות שנת הלידה היא 16 או 17. נבדק בסימולטור הרשמי, וחודש הלידה אינו משנה."
+    },
+    "reservist": {
+      "status": "notApplicableToThisYear",
+      "note": "סעיף 39ב, זיכוי בעד שירות מילואים כלוחם, נוסף בחוק לתיקון פקודת מס הכנסה מספר 283 שפורסם ב-23 בנובמבר 2025. הזכאות בגין שירות בשנת 2025 מובאת בחשבון בשנת המס 2026, ולכן אינה רלוונטית לדוח לשנת 2025."
+    }
+  },
+  "capitalGainsSecurities": {
+    "status": "verified",
+    "lawRef": "סעיפים 91, 92, 101 לפקודה, ונספח ג טופס 1322",
+    "form": "1322",
+    "rateBuckets": [
+      {
+        "bps": 1500,
+        "gainCode": "12",
+        "label": "רווח הון מאיגרת חוב, נייר ערך מסחרי, מלווה או הלוואה שאינם צמודים"
+      },
+      {
+        "bps": 2000,
+        "gainCode": "10",
+        "label": "אותם ניירות, אצל בעל מניות מהותי"
+      },
+      {
+        "bps": 2500,
+        "gainCode": "13",
+        "label": "רווח הון ריאלי מניירות ערך"
+      },
+      {
+        "bps": 3000,
+        "gainCode": "48",
+        "label": "רווח הון ריאלי מניירות ערך אצל בעל מניות מהותי"
+      },
+      {
+        "bps": 3500,
+        "gainCode": "44",
+        "label": "חלק רווח ההון הריאלי מניירות ערך זרים לתקופה שעד 31.12.2004"
+      }
+    ],
+    "realGainBps": 2500,
+    "offsetOrder": [
+      "currentYearSecuritiesLoss",
+      "carriedForwardSecuritiesLoss",
+      "nonSecuritiesCapitalLoss",
+      "currentYearBusinessLoss"
+    ],
+    "interestOffsetMaxBps": 2500,
+    "preTwoThousandSixInterestOffsetMaxBps": 2000,
+    "carriedForwardFromYear": 2006,
+    "note": "הקצאת ההפסד בין עמודות שיעורי המס אינה קבועה בטופס, ולפי חוזר רשות המסים 10/2025 נתונה לנישום גמישות בבחירה. החישוב כאן מקזז קודם כנגד השיעור הגבוה, שהוא הבחירה שממזערת את המס, ומציין זאת במפורש.",
+    "outOfScope": "הפסד הון שאינו מניירות ערך, הפסד עסקי, נכס בחו\"ג, מכירה לצד קשור, ניירות ערך שחלות עליהם הוראות סעיף 101, וניירות שנרשמו בספרי עסק."
+  },
+  "interestRelief125": {
+    "status": "verified",
+    "lawRef": "סעיפים 125ד, 125ה",
+    "codes": "078, 126, 142",
+    "ceiling125dA": 6756000,
+    "lowIncomeDeduction125dB": 1056000,
+    "ageDeductionIndividual125dC1": 1452000,
+    "ageDeductionCouple125dC2": 1776000,
+    "maxExemption125e": 3830400,
+    "ageBranchBornUpToYear": 1948,
+    "ageBranchStatus": "verified",
+    "exemptionRate125eBps": 3500,
+    "note": "הניכוי למעוטי הכנסה לפי 125ד(ב) הוא סכום השנה בניכוי העודף של ההכנסה הכוללת על התקרה המוטבת. למי שנולד עד שנת ענף הגיל מתווספים גם ניכוי הגיל לפי 125ד(ג) וגם פטור 125ה, שהוא 35% מהחלק בתקרת הקצבה המזכה שההכנסה האחרת אינה מנצלת. סך ההקלה אינו עולה על הריבית עצמה."
+  },
+  "retirementGrant": {
+    "status": "verified",
+    "lawRef": "סעיף 9(7א)(א)",
+    "codes": "258/272",
+    "shareOfLastSalaryBps": 15000,
+    "note": "הפטור הוא 150% מהמשכורת האחרונה לכל שנת עבודה, ולא יותר מהתקרה השנתית. העודף חייב בשיעורי מס רגילים ונרשם בשדה 258/272. פריסה לפי סעיף 8(ג) מוציאה את התיק מטופס 135."
+  },
+  "deathGrant": {
+    "status": "outOfForm135",
+    "lawRef": "סעיף 9(7א)(ב), ושיעור המס לפי סעיף 125א",
+    "monthsOfLastSalary": 2,
+    "shareOfLastSalaryBps": 20000,
+    "maxRateBps": 4000,
+    "requiredForm": "1301",
+    "note": "מענק הון שנתקבל עקב מוות פטור עד שתי משכורות אחרונות לכל שנת עבודה, ולא יותר מהתקרה השנתית. על העודף חל סעיף 125א, שמגביל את שיעור המס ל-40%; מס יסף לפי סעיף 121ב עשוי לחול מעליו, ולכן 40% אינו תקרה מוחלטת. דברי ההסבר של שדה 258/272 בטופס 135 מדברים על מענקי פרישה וקצבאות בלבד, ולטופס אין שדה למענק עקב מוות ואין בו מקום לשיעור של 125א. לכן הדיווח הוא בטופס 1301.",
+    "alternativeRoutes": [
+      "פריסה לאחור של החלק החייב, עד שש שנות מס המסתיימות בשנת הפטירה",
+      "בחירה למסות את המענק כהכנסת הנפטר, ואז חל הפטור של סעיף 9(7א)(א) במקום הפטור הכפול"
+    ]
+  },
+  "pensionExemption": {
+    "status": "verified",
+    "lawRef": "סעיף 9א",
+    "codes": "258/272, 101/102",
+    "monthlyQualifyingCeiling": 912000,
+    "exemptionRateBps": 5200,
+    "retirementAge": {
+      "male": {
+        "years": 67,
+        "months": 0
+      },
+      "female": [
+        {
+          "bornUpToYear": 1959,
+          "years": 62,
+          "months": 0
+        },
+        {
+          "bornUpToYear": 1960,
+          "years": 62,
+          "months": 4
+        },
+        {
+          "bornUpToYear": 1961,
+          "years": 62,
+          "months": 8
+        },
+        {
+          "bornUpToYear": 1962,
+          "years": 63,
+          "months": 0
+        },
+        {
+          "bornUpToYear": 1963,
+          "years": 63,
+          "months": 3
+        },
+        {
+          "bornUpToYear": 1964,
+          "years": 63,
+          "months": 6
+        },
+        {
+          "bornUpToYear": 1965,
+          "years": 63,
+          "months": 9
+        },
+        {
+          "bornUpToYear": 1966,
+          "years": 64,
+          "months": 0
+        },
+        {
+          "bornUpToYear": 1967,
+          "years": 64,
+          "months": 3
+        },
+        {
+          "bornUpToYear": 1968,
+          "years": 64,
+          "months": 6
+        },
+        {
+          "bornUpToYear": 1969,
+          "years": 64,
+          "months": 9
+        },
+        {
+          "bornUpToYear": null,
+          "years": 65,
+          "months": 0
+        }
+      ]
+    },
+    "note": "הפטור הוא שיעור מתקרת הקצבה המזכה של החודשים שבעדם התקבלה הקצבה, ולא יותר מהקצבה עצמה. הוא מותנה בהגעה לגיל פרישה או בפרישה מוקדמת בשל נכות יציבה של 75% ומעלה. משיכת מענקי פרישה פטורים, היוון קצבה, או קיום קצבה מוכרת, משנים את החישוב ואינם מכוסים כאן."
+  },
+  "creditRates": {
+    "donations": {
+      "bps": 3500,
+      "min": 20000,
+      "max": 1001980800,
+      "incomeShareCapBps": 3000,
+      "note": "התקרה היא הנמוך מבין הסכום המרבי ו-30% מההכנסה החייבת. מתחת לסכום המינימלי אין זיכוי.",
+      "lawRef": "סעיף 46",
+      "codes": "037/237"
+    },
+    "lifeInsuranceRisk": {
+      "bps": 2500,
+      "lawRef": "סעיף 45א",
+      "codes": "036/081"
+    },
+    "survivorsPension": {
+      "bps": 3500,
+      "lawRef": "סעיף 45א",
+      "codes": "140/240"
+    },
+    "pensionEmployeeMember": {
+      "bps": 3500,
+      "lawRef": "סעיף 45א(ב)",
+      "codes": "045/086"
+    },
+    "commemoration": {
+      "bps": 3000,
+      "lawRef": "סעיף 46א",
+      "codes": "143/144"
+    },
+    "relativeInInstitution": {
+      "status": "verified",
+      "bps": 3500,
+      "incomeFloorShareBps": 1250,
+      "lawRef": "סעיף 44",
+      "codes": "132/232",
+      "note": "הזיכוי הוא 35% מהחלק בהוצאה שעולה על 12.5% מההכנסה החייבת, ומותנה בכך שהכנסות בעל המוגבלות ובן זוגו, החייבות והפטורות, לא עלו על תקרת השנה, ובצירוף טופס 127. אי אפשר לקבלו בעד ילד שנדרשו בגינו נקודות זיכוי."
+    },
+    "insuranceAndPension": {
+      "status": "verified",
+      "lawRef": "סעיפים 45א ו-47",
+      "codes": "036/081, 140/240, 045/086",
+      "overallShareBps": 700,
+      "favouredOverallShareBps": 500,
+      "insuranceShareBps": 500,
+      "survivorsShareBps": 150,
+      "minimumSaving": 219600,
+      "favouredMemberMinimum": 2279000,
+      "note": "הקצאת הסכום המוכר היא לפי שיעור הזיכוי מהגבוה לנמוך: קודם קצבה ושאירים ב-35% ואחר כך ביטוח חיים ב-25%. הסכום המוכר הכולל הוא 7% מההכנסה המזכה, ולמי שהפקיד לפחות את סכום העמית המוטב הוא 5% מתקרת 45א(ה)(2). בתוך זה, ביטוח חיים ושאירים חולקים 5% ושאירים מוגבלים ל-1.5%. כל התקרות לא יפחתו מסכום החיסכון המזערי."
+    },
+    "industrialShifts": {
+      "bps": 1500,
+      "maxCredit": 1212000,
+      "incomeCeiling": 13848000,
+      "lawRef": "סעיף 10",
+      "codes": "068/069"
+    }
+  },
+  "ceilings": {
+    "eligibleIncomeEmploymentOnly47a1_1": 11280000,
+    "eligibleIncomeNonEmployment47a1_2": 15960000,
+    "insuranceAndBenefits45aD": 219600,
+    "insuranceAndBenefits45aE1": 219600,
+    "insuranceAndBenefits45aE2": 22560000,
+    "selfEmployedMemberIncome47a3": 11280000,
+    "additionalIncome47a5_2": 28200000,
+    "qualifyingPensionExemption9aA": 10944000,
+    "pensionExemptionRateBps": 5200,
+    "retirementGrantExemptionPerYear9_7aA": 1331000,
+    "deathGrantExemptionPerYear9_7aB": 2662000,
+    "pensionContinuity9_7aZ1": 39277000,
+    "studyFundDeterminingSalary3e": 18854400,
+    "relativeInInstitutionIndividual": 18200000,
+    "relativeInInstitutionCouple": 29100000,
+    "exemptResidentialRentMonthly": 547100,
+    "gamblingExemptionPerPrize": 3276000,
+    "eilatResidentIncome": 25980000,
+    "eilatResidentRateBps": 1000,
+    "securityForcesSpecialSalary": 17256000,
+    "disability9_5": {
+      "personalExertionMoreThanAYear": 43080000,
+      "personalExertionDefenceAllowance": 61280000,
+      "nonPersonalExertion": 7932000,
+      "compensationSavingsInterest": 32628000
+    },
+    "note": "התקרות המסומנות ל-2025 נקראו מפרק ג של לוח העזר לשנת 2025. לשנים אחרות יש לקרוא את פרק ג של אותה שנה לפני שימוש בהן."
+  },
+  "freezeNote": "חוק ההתייעלות הכלכלית לשנת התקציב 2025 קובע שב-1 בינואר של שנות המס 2025 עד 2027 לא יתואמו הסכומים שאמורים להיות ממודדים לפי סעיף 120ב לפקודה. לכן סכומים רבים לשנת 2025 זהים לשנת 2024.",
+  "settlements": {
+    "status": "inSettlementsFile",
+    "computation": {
+      "status": "verified",
+      "monthsInYear": 12,
+      "incomeScope": "personalExertion",
+      "note": "הזיכוי הוא שיעור ההנחה מההכנסה מיגיעה אישית עד תקרת היישוב, כפול מספר החודשים חלקי 12, ולא יותר מהמס ברוטו. החודשים מקטינים את ההכנסה ולא את התקרה. הכנסה שאינה מיגיעה אישית והכנסה בשיעורים מיוחדים אינן נכללות בבסיס."
+    },
+    "tiers": null,
+    "localities": null,
+    "source": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2023.pdf",
+    "sourceChapter": "פרק ה להטבה ופרק ח לרשימת היישובים",
+    "parsingNote": "הרשימה מופקת ב-pdftotext -table, ששומר על הפרדת העמודות גם ב-RTL. קוד התקרה לשדות 093/193 אינו מודפס בחוברת ונקרא מאשף היישובים של הסימולטור הרשמי. ראה data/tax/<year>/settlements.json ו-scripts/gen_settlements.py.",
+    "benefitScopeNote": "ההטבה תינתן מהכנסה חייבת שהיא הכנסה מיגיעה אישית בלבד, ובכפוף לתנאי סעיף 11 לפקודה.",
+    "evacueeNote": "בעקבות המלחמה פורסמו הנחיות מיוחדות למפונים מיישובים מוטבים. יש לעקוב אחר הנחיות רשות המסים לשנה הרלוונטית."
+  },
+  "unverified": [],
+  "sources": [
+    {
+      "title": "לוח עזר לחישוב מס הכנסה ממשכורת ושכר עבודה לשנת המס 2023",
+      "url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2023.pdf"
+    },
+    {
+      "title": "דע זכויותיך וחובותיך לשנת המס 2023",
+      "note": "פרק הפטורים, הניכויים ונקודות הזיכוי, וההסברים למילוי הטופס"
+    }
+  ]
+}

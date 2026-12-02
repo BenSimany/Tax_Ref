@@ -1,0 +1,3375 @@
+{
+  "schemaVersion": 1,
+  "taxYear": 2023,
+  "status": "verified",
+  "source": "לוח עזר לחישוב מס הכנסה ממשכורת ושכר עבודה לשנת המס 2023, פרק היישובים המוטבים",
+  "count": 468,
+  "settlements": [
+    {
+      "name": "אבו קורינאת )יישוב(",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1342,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אבו תלול",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1375,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אביבים",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 1115,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "אבירים",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1220,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אבן מנחם",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1081,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אבן שמואל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 400,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אבני איתן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4011,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אבנת",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3786,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אבשלום",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1311,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "אדורה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 3759,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אדמית",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 1068,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "אודם",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4010,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אוהד",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1046,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "אום בטין",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1358,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אופקים",
+      "discountBps": 1800,
+      "incomeCeiling": 25152000,
+      "symbol": 31,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "אור הגנוז",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1294,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אור הנר",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 67,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "אורטל",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4013,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אורים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 403,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אחוזם",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 821,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אחיהוד",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 785,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "איבים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 338,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "איילת השחר",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 77,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אילון",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 294,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אילות",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1126,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "איתן",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 37,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אל -רום",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4003,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אל סייד",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1359,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אלומות",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 330,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אלוני הבשן",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 4017,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "אלי-עד",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4002,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אליאב",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1365,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אליפז",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1248,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אליפלט",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 730,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אלמגור",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1125,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אלקוש",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 603,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אמירים",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1064,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "אמנון",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1253,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אמציה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 23,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אניעם",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4012,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אספר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3754,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אפיק",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4301,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אפיקים",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 176,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ארגמן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3598,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ארז",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 714,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "אשבול",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 71,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אשבל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1276,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אשדות יעקב )איחוד(",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 199,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אשדות יעקב )מאוחד(",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 188,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "אשחר",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1188,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אשכולות",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 3722,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אשל הנשיא",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2021,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אשלים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1152,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "אשרת",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1256,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "באר אורה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 21,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "באר מילכה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1278,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "בארי",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 399,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "בוסתן הגליל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 559,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "בוקעאתא",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4001,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "בטחה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 762,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "ביר הדאג'",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1348,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "בירייה",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 368,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "בית ג'ן",
+      "discountBps": 1400,
+      "incomeCeiling": 25152000,
+      "symbol": 480,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "בית הגדי",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 723,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "בית הלל",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 322,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "בית העמק",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 572,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "בית הערבה",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 3645,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "בית זרע",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 143,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "בית יוסף",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 265,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "בית קמה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 598,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "בית שאן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 9200,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "בן עמי",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 712,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "בני דקלים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1368,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "בני יהודה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4015,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "בני נצרים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1363,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "בצת",
+      "discountBps": 1200,
+      "incomeCeiling": 18060000,
+      "symbol": 589,
+      "ceilingCode": "06"
+    },
+    {
+      "name": "בר יוחאי",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1191,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ברור חיל",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 428,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "ברוש",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2060,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "ברעם",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 667,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "ג'ולס",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 485,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "ג'ש )גוש חלב(",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 487,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "גבולות",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 352,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "גבים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 424,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "גבעולים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2014,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "גבעות בר",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1344,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "גבעת יואב",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4021,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "גברעם",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 342,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "גדות",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 35,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "גונן",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 852,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "גורן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 755,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "גורנות הגליל",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1219,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "גילון",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1204,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "גילת",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 736,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "גינוסר",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 262,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "גיתה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1206,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "געתון",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 463,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "גרופית",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1129,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "גשור",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4022,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "גשר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 305,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "גשר הזיו",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 574,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "דבירה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 849,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "דגניה א'",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 62,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "דגניה ב'",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 79,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "דוב\"ב",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 1067,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "דורות",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 336,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "דימונה",
+      "discountBps": 1600,
+      "incomeCeiling": 20640000,
+      "symbol": 2200,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "דישון",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 2063,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "דלתון",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 431,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "דן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 303,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "דפנה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 302,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "דקל",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1241,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "דריג'את",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1349,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "האון",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 702,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "הגושרים",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 356,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "הילה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1208,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "הר עמשא",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1261,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "הררית",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1203,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "זיקים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 584,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "זמרת",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1065,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "זרועה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2064,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "חגי",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 3764,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "חד-נס",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4026,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "חולית",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1239,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "חולתה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 253,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "חוסן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 662,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "חוסנייה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1332,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "חוקוק",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 374,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "חורה",
+      "discountBps": 1800,
+      "incomeCeiling": 25152000,
+      "symbol": 1303,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "חורפיש",
+      "discountBps": 1400,
+      "incomeCeiling": 25152000,
+      "symbol": 496,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "חזון",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1047,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "חינוך( ניצנה )קהילת",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1195,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "חלוץ",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1272,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "חלץ",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 820,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "חמדיה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 343,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "חמדת",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3646,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "חניתה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 280,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "חספין",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4005,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "חצבה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 13,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "חצור הגלילית",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 2034,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "חצרים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 397,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "חרשים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1209,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "טובא-זנגרייה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 962,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "טירת צבי",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 268,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "טל-אל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1181,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "טללים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1177,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "טנא",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 3743,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "טפחות",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1214,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "יאנוח-ג'ת",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1295,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "יבול",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1232,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "יד מרדכי",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 358,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "יהל",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1158,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "יובל",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 2009,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "יובלים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1226,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "יונתן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4007,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "יושיביה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 803,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "יחיעם",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 409,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "יטבתה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 866,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "יכיני",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 811,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "יסוד המעלה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 29,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "יסעור",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 575,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "יעד",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1138,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "יערה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 795,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "יפית",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3566,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "יפתח",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 453,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "יראון",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 623,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "ירדנה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 2026,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ירוחם",
+      "discountBps": 1800,
+      "incomeCeiling": 25152000,
+      "symbol": 831,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "ירכא",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 502,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ישע",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 916,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "יתד",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1227,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "כברי",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 576,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "כדיתה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1338,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כורזים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1252,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כחל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1210,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כחלה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1367,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כיסופים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 840,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "כישור",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1153,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כליל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1183,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כלנית",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1229,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "כמאנה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1331,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כמהין",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1291,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כמון",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1201,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כנף",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4028,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כנרת )מושבה(",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 63,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כנרת )קבוצה(",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 57,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כסיפה",
+      "discountBps": 1800,
+      "incomeCeiling": 25152000,
+      "symbol": 1059,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "כסרא-סמיע",
+      "discountBps": 1400,
+      "incomeCeiling": 25152000,
+      "symbol": 1296,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "כפר בלום",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 357,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כפר גלעדי",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 76,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כפר הנשיא",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 443,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כפר חושן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 609,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כפר חנניה",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1297,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "כפר חרוב",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4004,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כפר יאסיף",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 507,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כפר מימון",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1095,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "כפר מסריק",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 297,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כפר סאלד",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 345,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כפר עזה",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 845,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "כפר ראש הנקרה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 579,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "כפר רוזנואלד )זרעית(",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 1130,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "כפר רופין",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 295,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כפר שמאי",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 605,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "כרכום",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1285,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כרם בן זמרה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 664,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "כרם שלום",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1085,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "כרמי קטיף",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1374,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כרמיאל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1139,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כרמייה",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 768,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "כרמים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1198,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "כרמל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 3656,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "לבון",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1207,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "לבנים",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1230,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "להב",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2023,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "להבות הבשן",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 380,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "לוחמי הגיטאות",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 595,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "לוטם",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1171,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "לוטן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1255,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "לימן",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 674,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "לפידות",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1173,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "לקיה",
+      "discountBps": 1800,
+      "incomeCeiling": 25152000,
+      "symbol": 1060,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "מבוא חמה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4204,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מבועים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1080,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מבטחים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 829,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "מבקיעים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 573,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "מג'דל שמס",
+      "discountBps": 2000,
+      "incomeCeiling": 25152000,
+      "symbol": 4201,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "מגאר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 481,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מגדל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 65,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מגן",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 695,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "מדרשת בן גוריון",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1140,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מולדה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1360,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מורן",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1163,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מחולה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3599,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מחנה טלי",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1418,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מחנה יוכבד",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1416,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "מחנה יפה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1415,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מחנה יתיר",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1196,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מחניים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 308,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מטולה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 43,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "מיצר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4019,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מירון",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 607,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מכחול",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1343,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מכמנים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1202,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מלילות",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2044,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מלכייה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 596,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "מנוף",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1174,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מנות",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1205,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מנחמיה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 48,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מנרה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 347,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "מסדה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 263,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מסלול",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 748,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מסעדה",
+      "discountBps": 1400,
+      "incomeCeiling": 25152000,
+      "symbol": 4203,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "מעגלים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1082,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מעגן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 678,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מעוז חיים",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 272,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מעון",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3657,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מעונה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 570,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מעיין ברוך",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 416,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "מעיליא",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 518,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "מעלה גמלא",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4008,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מעלות-תרשיחא",
+      "discountBps": 1400,
+      "incomeCeiling": 25152000,
+      "symbol": 1063,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "מפלסים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 668,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "מצדות יהודה",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 3745,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "מצובה",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 325,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "מצפה רמון",
+      "discountBps": 1800,
+      "incomeCeiling": 25152000,
+      "symbol": 99,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "מצפה שלם",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 3610,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מרגליות",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 843,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "מרום גולן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4101,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "מרחב עם",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1340,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "משאבי שדה",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 421,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "משגב עם",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 378,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "משואה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3605,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "משכיות",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3785,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "משמר הירדן",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 732,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "משמר הנגב",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 395,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "מתת",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 1184,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "נאות גולן",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4551,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "נאות הכיכר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1124,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נאות מרדכי",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 408,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נאות סמדר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1197,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נבטים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 396,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "נגוהות",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 3724,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "נהרייה",
+      "discountBps": 1200,
+      "incomeCeiling": 21924000,
+      "symbol": 9100,
+      "ceilingCode": "10"
+    },
+    {
+      "name": "נוב",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4304,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נווה",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1366,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "נווה אור",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 590,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נווה אטי\"ב",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4303,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נווה איתן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 296,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נווה זוהר",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1057,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "נווה זיו",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1314,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נווה חריף",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1279,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נועם",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 15,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "נחל עוז",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 844,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "נחף",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 522,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נטועה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 1147,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "נטור",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 4014,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "נטע",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1369,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "ניצני סיני",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1280,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ניר יצחק",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 402,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "ניר משה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2047,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "ניר עוז",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 69,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "ניר עם",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 348,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "ניר עקיבא",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2048,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "נירים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 602,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "נמרוד",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4035,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נס עמים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1143,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "נעמ\"ה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3713,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "נתיב העשרה",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1242,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "נתיב השיירה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 792,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "נתיבות",
+      "discountBps": 1600,
+      "incomeCeiling": 21924000,
+      "symbol": 246,
+      "ceilingCode": "10"
+    },
+    {
+      "name": "סאסא",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 578,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "סוסיה",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 3756,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "סופה",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1238,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "סלמה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1245,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "סמר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1156,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "סנסנה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 3777,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "סעד",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 419,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "סער",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 454,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "ספיר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1176,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ע'ג'ר",
+      "discountBps": 2000,
+      "incomeCeiling": 25152000,
+      "symbol": 4501,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "עבדון",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 892,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עברון",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 376,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "עזוז",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 328,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עידן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1175,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עין אל-אסד",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 546,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עין גב",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 273,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "עין גדי",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2042,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "עין הבשור",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1240,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "עין המפרץ",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 289,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "עין הנצי\"ב",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 383,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עין השלושה",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 676,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "עין זיוון",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4503,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עין חצבה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1053,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "עין יהב",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 806,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עין יעקב",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 813,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עין קנייא",
+      "discountBps": 1400,
+      "incomeCeiling": 25152000,
+      "symbol": 4502,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "עין תמר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1251,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עיר אובות",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1187,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "עלומים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1146,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "עלמה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 688,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עמוקה",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1212,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "עמיעד",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 385,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "עמיעוז",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 318,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "עמיר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 319,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עמקה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 708,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "עצמון שגב",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 917,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "עראבה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 531,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "עראמשה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 1246,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "ערב אל נעים",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1335,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ערד",
+      "discountBps": 1800,
+      "incomeCeiling": 25152000,
+      "symbol": 2560,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "ערערה-בנגב",
+      "discountBps": 1800,
+      "incomeCeiling": 25152000,
+      "symbol": 1192,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "עתניאל",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 3748,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "פארן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1151,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "פדויים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 750,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "פורייה - כפר עבודה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1104,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "פורייה - נווה עובד",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1105,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "פורייה עילית",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1313,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "פטיש",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 749,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "פלך",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1185,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "פני חבר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3723,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "פסוטה",
+      "discountBps": 1400,
+      "incomeCeiling": 25152000,
+      "symbol": 535,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "פעמי תש\"ז",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2059,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "פצאל",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3615,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "פקיעין )בוקייעה(",
+      "discountBps": 1400,
+      "incomeCeiling": 25152000,
+      "symbol": 536,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "פקיעין חדשה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 281,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "פרוד",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 599,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "פרי גן",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1231,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "צאלים",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 413,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "צביה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1180,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "צבעון",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1213,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "צוחר",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1136,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "צופר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1150,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "צוקים",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1262,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "צוריאל",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 774,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "צורית",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1221,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "צפת",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 8000,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "קדמת צבי",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4025,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "קדרים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1211,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "קורנית",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1179,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "קטורה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1052,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "קלחים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 414,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "קליה",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 3601,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "קלע",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4024,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "קצר א-סר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1347,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "קצרין",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 4100,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "קריית ארבע",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3611,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "קריית שמונה",
+      "discountBps": 2000,
+      "incomeCeiling": 25152000,
+      "symbol": 2800,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "קשת",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4006,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ראמה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 543,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "ראס אל-עין",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1334,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ראש פינה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 26,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "רביבים",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 354,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "רביד",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1225,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "רגבה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 390,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "רהט",
+      "discountBps": 1600,
+      "incomeCeiling": 21924000,
+      "symbol": 1161,
+      "ceilingCode": "10"
+    },
+    {
+      "name": "רוח מדבר",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1341,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "רוחמה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 362,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "רועי",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3619,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "רותם",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3782,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "רחוב",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 854,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "ריחאנייה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 540,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "רמות",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4702,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "רמות נפתלי",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 372,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "רמת מגשימים",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 4701,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "רנן",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 789,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "רעים",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 713,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "רקפת",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1228,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "רתמים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1260,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שאר ישוב",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 324,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שבי דרום",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1377,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "שבי ציון",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 282,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שגב-שלום",
+      "discountBps": 1800,
+      "incomeCeiling": 25152000,
+      "symbol": 1286,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "שדה אליהו",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 304,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שדה אליעזר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 861,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שדה בוקר",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 885,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "שדה דוד",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 36,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שדה נחום",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 259,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שדה נחמיה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 329,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שדה ניצן",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1058,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "שדה צבי",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2049,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שדי אברהם",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1223,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "שדי תרומות",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 2057,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שדמות מחולה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 3578,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שדרות",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1031,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "שובה",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 761,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "שובל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 394,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שומרה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 614,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "שומרייה",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1265,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שוקדה",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 415,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "שורשים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1235,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שזור",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 527,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "שחרות",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1266,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "שיבולים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 865,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שיזף",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1378,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שיטים",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 1267,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "שייח' דנון",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 658,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שכניה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1160,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שלווה",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 873,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שלווה במדבר",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1373,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שלומי",
+      "discountBps": 2000,
+      "incomeCeiling": 25152000,
+      "symbol": 812,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "שלומית",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1364,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "שמיר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 366,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שמעה",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 3784,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "שמרת",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 432,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שני",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1287,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שניר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1132,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שעב",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 538,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שעל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 4009,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שער הגולן",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 264,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "שפר",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 846,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "שקף",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1233,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שרשרת",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 398,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "שתולה",
+      "discountBps": 1400,
+      "incomeCeiling": 21288000,
+      "symbol": 1045,
+      "ceilingCode": "09"
+    },
+    {
+      "name": "תאשור",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2062,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "תדהר",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2061,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "תובל",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 1172,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "תושייה",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1083,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "תל קציר",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 719,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "תל שבע",
+      "discountBps": 1800,
+      "incomeCeiling": 25152000,
+      "symbol": 1054,
+      "ceilingCode": "13"
+    },
+    {
+      "name": "תל תאומים",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1283,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "תלם",
+      "discountBps": 1000,
+      "incomeCeiling": 17412000,
+      "symbol": 3719,
+      "ceilingCode": "05"
+    },
+    {
+      "name": "תלמי אליהו",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1051,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "תלמי ביל\"ו",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 2050,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "תלמי יוסף",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 1237,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "תלמים",
+      "discountBps": 700,
+      "incomeCeiling": 14184000,
+      "symbol": 814,
+      "ceilingCode": "02"
+    },
+    {
+      "name": "תפרח",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 709,
+      "ceilingCode": "08"
+    },
+    {
+      "name": "תקומה",
+      "discountBps": 2000,
+      "incomeCeiling": 25908000,
+      "symbol": 665,
+      "ceilingCode": "14"
+    },
+    {
+      "name": "תרבין א-צאנע",
+      "discountBps": 1200,
+      "incomeCeiling": 20640000,
+      "symbol": 1346,
+      "ceilingCode": "08"
+    }
+  ],
+  "specialCeilingCodes": {
+    "eilat": {
+      "name": "אילת",
+      "discountBps": 1000,
+      "ceilingCode": "15"
+    },
+    "securityForces": {
+      "name": "כוחות הביטחון",
+      "discountBps": 500,
+      "ceilingCode": "01"
+    }
+  },
+  "splitPeriodSettlements": [
+    {
+      "name": "אבו סנאן",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "בענה",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "ג'דיידה-מכר",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "דייר אל-אסד",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "דייר חנא",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "טבריה",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "טמרה",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "כאבול",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "מג'ד אל-כרום",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "מזרעה",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "סאג'ור",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "סח'נין",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    },
+    {
+      "name": "עכו",
+      "appendix": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023"
+    }
+  ],
+  "settlementsAlsoInAnAppendix": [],
+  "splitPeriodNote": "יישוב שמופיע כאן נמצא בנספח של לוח העזר ולא בטבלה הראשית, ובנספח מופיעים לו שני שיעורי הטבה ושתי תקרות לשתי תקופות בתוך שנת המס. אי אפשר לייחס לו שיעור אחד לשנה, ולכן יש לקרוא את הנספח עצמו.",
+  "appendices": [
+    {
+      "heading": "פקודת מס הכנסה )מס' ,)256 פרק ט - רשימת היישובים המוטבים לפי חוק לתיקון | התשפ\"א2020- | 31.12.2023-16.2.2023 *15.2.2023-1.1.2023",
+      "settlements": [
+        "אבו סנאן",
+        "בענה",
+        "ג'דיידה-מכר",
+        "דייר אל-אסד",
+        "דייר חנא",
+        "טבריה",
+        "טמרה",
+        "כאבול",
+        "מג'ד אל-כרום",
+        "מזרעה",
+        "סאג'ור",
+        "סח'נין",
+        "עכו"
+      ]
+    }
+  ],
+  "unparsedLines": [],
+  "offTierRows": []
+}

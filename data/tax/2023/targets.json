@@ -1,0 +1,648 @@
+{
+  "schemaVersion": 1,
+  "taxYear": 2023,
+  "form": "135",
+  "fields": {
+    "salary": {
+      "label": "הכנסה ממשכורת ומשכר עבודה",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form106"
+      ]
+    },
+    "socialInsuranceAsEmployeeNotIn106": {
+      "label": "תקבול ביטוח לאומי כשכיר שאינו כלול ב-106",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "socialInsurance"
+      ]
+    },
+    "socialInsuranceDirect": {
+      "label": "תקבול ביטוח לאומי שלא התקבל כשכיר",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "socialInsurance"
+      ]
+    },
+    "nonBookkeepingIncome": {
+      "label": "הכנסה שאינה חייבת בניהול ספרים",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "review",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "industrialShifts": {
+      "label": "עבודה במשמרות בתעשייה",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form106"
+      ]
+    },
+    "taxableRetirement": {
+      "label": "מענק פרישה וקצבה חייבים",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "review",
+      "profile": "blocked",
+      "min": 0,
+      "sourceDocuments": [
+        "form161",
+        "form106"
+      ]
+    },
+    "withheldSalaryTax": {
+      "label": "מס שנוכה ממשכורת ומקצבאות",
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form106"
+      ]
+    },
+    "withheldInterestTax": {
+      "label": "ניכוי במקור מריבית",
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "review",
+      "min": 0,
+      "sourceDocuments": [
+        "form867"
+      ]
+    },
+    "withheldOtherTax": {
+      "label": "ניכוי במקור מהכנסות אחרות",
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "review",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "insuredIncome": {
+      "label": "הכנסה מבוטחת",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "review",
+      "min": 0,
+      "sourceDocuments": [
+        "form106"
+      ]
+    },
+    "employerPension": {
+      "label": "הפקדות המעביד לקופת גמל לקצבה",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "review",
+      "min": 0,
+      "sourceDocuments": [
+        "form106"
+      ]
+    },
+    "employeePensionCredit": {
+      "label": "תשלומים לקצבה כעמית שכיר",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form106",
+        "pensionContributionCert"
+      ]
+    },
+    "lifeInsuranceRisk": {
+      "label": "ביטוח חיים, מרכיב הריסק",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form106",
+        "lifeInsuranceCert"
+      ]
+    },
+    "survivorsPension": {
+      "label": "ביטוח קצבת שאירים",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form106",
+        "lifeInsuranceCert"
+      ]
+    },
+    "donations": {
+      "label": "תרומות למוסדות ציבור",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "donationReceipt"
+      ]
+    },
+    "institutionCare": {
+      "label": "החזקת בן משפחה במוסד",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form116A",
+        "form127"
+      ]
+    },
+    "commemoration": {
+      "label": "הוצאות להנצחת זכרו של מי שנספה",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "review",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "eilatIncome": {
+      "label": "הכנסה מיגיעה אישית שהופקה באילת",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form106"
+      ]
+    },
+    "capitalSalesTurnover": {
+      "label": "מחזור מכירות מניירות ערך סחירים",
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "review",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form1322",
+        "form867"
+      ]
+    },
+    "capitalFormCount": {
+      "label": "מספר טופסי רווח הון שצורפו",
+      "scope": "household",
+      "kind": "count",
+      "aggregation": "single",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form1322"
+      ]
+    },
+    "capitalLossCarryForward": {
+      "label": "הפסדי הון שלא קוזזו, להעברה לשנה הבאה",
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "single",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form1322"
+      ]
+    },
+    "exemptDisability95": {
+      "label": "הכנסות פטורות לפי סעיף 9(5)",
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "blocked",
+      "min": 0,
+      "sourceDocuments": [
+        "disabilityApproval",
+        "blindCert"
+      ]
+    },
+    "exemptResidentialRent": {
+      "label": "הכנסה פטורה משכר דירה למגורים",
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "review",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "totalExempt": {
+      "label": "סך ההכנסות הפטורות",
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "review",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "residentialRent10": {
+      "label": "הכנסה משכר דירה למגורים, מסלול 10%",
+      "rateBps": 1000,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "housePropertyIncome": {
+      "label": "הכנסה מנכס בית",
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "blocked",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "illegalProvidentWithdrawal": {
+      "label": "משיכה שלא כדין מקופת גמל",
+      "rateBps": 3500,
+      "scope": "person",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "otherRegularRateIncome": {
+      "label": "הכנסות אחרות בשיעורי מס רגילים שאינן מיגיעה אישית",
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "interestSecurities15": {
+      "label": "ריבית על ניירות ערך ודיבידנד ממפעל מאושר, 15%",
+      "rateBps": 1500,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form867"
+      ]
+    },
+    "interestSecurities20": {
+      "label": "ריבית על ניירות ערך, עד 20%",
+      "rateBps": 2000,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form867"
+      ]
+    },
+    "interestSecurities25": {
+      "label": "ריבית על ניירות ערך, עד 25%",
+      "rateBps": 2500,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form867"
+      ]
+    },
+    "dividendRedeemableShares25": {
+      "label": "דיבידנד ורווח ממניות הניתנות לפדיון, 25%",
+      "rateBps": 2500,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form867"
+      ]
+    },
+    "interestSecurities35": {
+      "label": "ריבית על ניירות ערך ומניות לפדיון, 35%",
+      "rateBps": 3500,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form867"
+      ]
+    },
+    "depositInterest15": {
+      "label": "ריבית על פקדונות ותוכניות חיסכון, 15%",
+      "rateBps": 1500,
+      "depositInterest": true,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form867"
+      ]
+    },
+    "depositInterest20": {
+      "label": "ריבית על פקדונות ותוכניות חיסכון, עד 20%",
+      "rateBps": 2000,
+      "depositInterest": true,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form867"
+      ]
+    },
+    "depositInterest25": {
+      "label": "ריבית על פקדונות ותוכניות חיסכון, עד 25%",
+      "rateBps": 2500,
+      "depositInterest": true,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "form867"
+      ]
+    },
+    "gambling35": {
+      "label": "הימורים, הגרלות ופרסים, 35%",
+      "rateBps": 3500,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "renewableEnergyRent31": {
+      "label": "השכרת מקרקעין לפי חוק אנרגיות מתחדשות, 31%",
+      "rateBps": 3100,
+      "scope": "household",
+      "kind": "money",
+      "aggregation": "sum",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "other"
+      ]
+    },
+    "bankAccountNumber": {
+      "label": "מספר חשבון בנק להחזר",
+      "scope": "household",
+      "kind": "account",
+      "aggregation": "single",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "bankProof"
+      ]
+    },
+    "bankBranchCode": {
+      "label": "סמל בנק וסניף",
+      "scope": "household",
+      "kind": "account",
+      "aggregation": "single",
+      "profile": "simple",
+      "min": 0,
+      "sourceDocuments": [
+        "bankProof"
+      ]
+    }
+  },
+  "targets": {
+    "form135": {
+      "salary": {
+        "registered": "158",
+        "partner": "172"
+      },
+      "socialInsuranceAsEmployeeNotIn106": {
+        "registered": "194",
+        "partner": "196"
+      },
+      "socialInsuranceDirect": {
+        "registered": "250",
+        "partner": "270"
+      },
+      "nonBookkeepingIncome": {
+        "registered": "150",
+        "partner": "170"
+      },
+      "industrialShifts": {
+        "registered": "068",
+        "partner": "069"
+      },
+      "taxableRetirement": {
+        "registered": "258",
+        "partner": "272"
+      },
+      "withheldSalaryTax": {
+        "household": "042"
+      },
+      "withheldInterestTax": {
+        "household": "043"
+      },
+      "withheldOtherTax": {
+        "household": "040"
+      },
+      "insuredIncome": {
+        "registered": "244",
+        "partner": "245"
+      },
+      "employerPension": {
+        "registered": "248",
+        "partner": "249"
+      },
+      "employeePensionCredit": {
+        "registered": "045",
+        "partner": "086"
+      },
+      "lifeInsuranceRisk": {
+        "registered": "036",
+        "partner": "081"
+      },
+      "survivorsPension": {
+        "registered": "140",
+        "partner": "240"
+      },
+      "donations": {
+        "registered": "037",
+        "partner": "237"
+      },
+      "institutionCare": {
+        "registered": "132",
+        "partner": "232"
+      },
+      "commemoration": {
+        "registered": "143",
+        "partner": "144"
+      },
+      "eilatIncome": {
+        "registered": "139",
+        "partner": "183"
+      },
+      "capitalSalesTurnover": {
+        "household": "256"
+      },
+      "capitalFormCount": {
+        "household": "054"
+      },
+      "capitalLossCarryForward": {
+        "household": "166"
+      },
+      "exemptDisability95": {
+        "registered": "109",
+        "partner": "309"
+      },
+      "exemptResidentialRent": {
+        "household": "332"
+      },
+      "totalExempt": {
+        "household": "209"
+      },
+      "residentialRent10": {
+        "household": "222"
+      },
+      "housePropertyIncome": {
+        "household": "059"
+      },
+      "illegalProvidentWithdrawal": {
+        "registered": "213",
+        "partner": "313"
+      },
+      "otherRegularRateIncome": {
+        "household": "167"
+      },
+      "interestSecurities15": {
+        "household": "060"
+      },
+      "interestSecurities20": {
+        "household": "067"
+      },
+      "interestSecurities25": {
+        "household": "157"
+      },
+      "dividendRedeemableShares25": {
+        "household": "141"
+      },
+      "interestSecurities35": {
+        "household": "050"
+      },
+      "depositInterest15": {
+        "household": "078"
+      },
+      "depositInterest20": {
+        "household": "126"
+      },
+      "depositInterest25": {
+        "household": "142"
+      },
+      "gambling35": {
+        "household": "227"
+      },
+      "renewableEnergyRent31": {
+        "household": "335"
+      },
+      "bankAccountNumber": {
+        "household": "277"
+      },
+      "bankBranchCode": {
+        "household": "278"
+      }
+    },
+    "simulator": {
+      "extends": "form135",
+      "exclude": [
+        "nonBookkeepingIncome",
+        "gambling35",
+        "renewableEnergyRent31",
+        "taxableRetirement",
+        "industrialShifts",
+        "lifeInsuranceRisk",
+        "survivorsPension",
+        "employeePensionCredit",
+        "donations",
+        "institutionCare",
+        "commemoration",
+        "eilatIncome",
+        "withheldInterestTax",
+        "withheldOtherTax",
+        "capitalSalesTurnover",
+        "capitalFormCount",
+        "capitalLossCarryForward",
+        "exemptDisability95",
+        "exemptResidentialRent",
+        "totalExempt",
+        "residentialRent10",
+        "housePropertyIncome",
+        "bankAccountNumber",
+        "bankBranchCode"
+      ],
+      "overrides": {}
+    }
+  },
+  "notes": [
+    "ההבחנה בין 250/270 לבין 194/196 היא אופן התקבול מביטוח לאומי: ישירות, או כשכיר. תקבול כשכיר שכן מופיע ב-106 נכלל ב-158/172 ואינו נרשם שוב.",
+    "השדות 042, 043 ו-040 הם שדות סך הכל למשק הבית, גם כשהטופס מציג שורות נפרדות לכל בן זוג.",
+    "שדה 043 מסכם ניכוי במקור מריבית רק מהכנסות שנכללו בשדות 078, 126 ו-142. ניכוי מהכנסות אחרות נרשם ב-040.",
+    "קיום הכנסה משכר דירה אינו פוסל 135. שדה 222 הוא מסלול 10% ושדה 332 הוא הפטור.",
+    "023/131 ו-132/232 חלופיים לאותו ילד: אי אפשר לקבל גם נקודות זיכוי וגם זיכוי החזקה במוסד.",
+    "השדה recreationReduction אינו קיים בשנת המס 2023: קודים 011/012, הוראת שעה בשנות המס 2024 ו-2025 בלבד."
+  ]
+}

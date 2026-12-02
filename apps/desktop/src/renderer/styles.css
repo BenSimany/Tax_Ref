@@ -1,0 +1,293 @@
+/* RTL Hebrew, quiet and dense: this is a working tool, not a brochure. */
+:root {
+  --ink: #1a1a1a;
+  --muted: #5a5f66;
+  --line: #d8dbe0;
+  --paper: #ffffff;
+  --shade: #f5f6f8;
+  --ok: #0f6b3f;
+  --ok-bg: #e8f4ed;
+  --warn: #8a5600;
+  --warn-bg: #fdf3e2;
+  --bad: #a01c1c;
+  --bad-bg: #fbeceb;
+  --accent: #1f4e8c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--shade);
+  color: var(--ink);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+header h1 {
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.tab {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.tab.current {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.screen-content > section {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+}
+
+h2 {
+  font-size: 18px;
+  margin: 0 0 8px;
+}
+
+h3 {
+  font-size: 16px;
+  margin: 20px 0 6px;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.banner {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 10px 12px;
+  margin: 12px 0;
+}
+
+.banner.ok {
+  background: var(--ok-bg);
+  border-color: var(--ok);
+  color: var(--ok);
+}
+
+.banner.warn {
+  background: var(--warn-bg);
+  border-color: var(--warn);
+  color: var(--warn);
+}
+
+.banner.error {
+  background: var(--bad-bg);
+  border-color: var(--bad);
+  color: var(--bad);
+}
+
+.banner.notice {
+  background: var(--shade);
+}
+
+.banner ul {
+  margin: 6px 0 0;
+  padding-inline-start: 20px;
+}
+
+.question {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+
+.prompt {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.choice {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 5px 12px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.choice.chosen {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+button.link {
+  background: none;
+  border: none;
+  color: var(--accent);
+  cursor: pointer;
+  font: inherit;
+  text-decoration: underline;
+  padding: 0 4px;
+}
+
+input {
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 5px 8px;
+  font: inherit;
+  max-width: 180px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+th,
+td {
+  border: 1px solid var(--line);
+  padding: 6px 8px;
+  text-align: start;
+  vertical-align: top;
+}
+
+th {
+  background: var(--shade);
+  font-weight: 600;
+}
+
+td.code {
+  font-family: Consolas, "Courier New", monospace;
+  /* Field codes are read left to right even on an RTL page. */
+  direction: ltr;
+  text-align: center;
+  white-space: nowrap;
+}
+
+td.detail {
+  direction: ltr;
+  text-align: start;
+  font-family: Consolas, "Courier New", monospace;
+  color: var(--muted);
+}
+
+td ul {
+  margin: 0;
+  padding-inline-start: 18px;
+}
+
+.good {
+  color: var(--ok);
+}
+
+.bad {
+  color: var(--bad);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.actions button:not(.link) {
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  padding: 7px 16px;
+}
+
+.actions button:not(.link):disabled {
+  background: var(--line);
+  border-color: var(--line);
+  color: var(--muted);
+  cursor: not-allowed;
+}
+
+footer {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 16px;
+}
+
+
+.screen-content {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-inline-size: 0;
+}
+
+.year-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.year-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.year-option:has(:checked) {
+  background: #edf3fa;
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.year-option input {
+  accent-color: var(--accent);
+  inline-size: 16px;
+  block-size: 16px;
+  margin: 0;
+}
+
+.year-summary {
+  min-height: 1.55em;
+}
